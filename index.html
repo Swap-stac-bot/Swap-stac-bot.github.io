@@ -1904,6 +1904,11 @@ textarea.form-input::-webkit-resizer { display: none; }
   #SWAPNIL VATSAL ADDITIONS
 \*-----------------------------------*/
 .sidebar,.sidebar.active{max-height:none}
+.contact-card{display:none}
+@media (max-width:1249px){.sidebar .sidebar-info_more{display:none}.contact-card{display:block;background:var(--eerie-black-2);border:1px solid var(--jet);border-radius:20px;padding:15px;box-shadow:var(--shadow-1);margin-top:15px}.contact-card-title{margin-bottom:12px}}
+@media (min-width:580px) and (max-width:1249px){.contact-card{width:520px;margin-inline:auto;padding:30px}}
+@media (min-width:768px) and (max-width:1249px){.contact-card{width:700px}}
+@media (min-width:1024px) and (max-width:1249px){.contact-card{width:950px}}
 .info_more-btn{display:none}
 .reach-out{color:var(--light-gray);font-size:var(--fs-6);font-weight:var(--fw-300);line-height:1.6;margin-bottom:20px}
 .contact-info .contact-link,.contact-info address{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
@@ -2318,6 +2323,48 @@ a.form-btn{width:auto;display:inline-flex}
             </li>
         </ul>
       </article>
+
+      <!-- CONTACT CARD (shown below the page content on phones and tablets) -->
+      <section class="contact-card" aria-label="Contact">
+        <h3 class="h3 contact-card-title">Contact</h3>
+        <p class="reach-out">Feel free to reach out. Happy to connect on research and other opportunities.</p>
+        <ul class="contacts-list">
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="mail-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+              <a href="mailto:swapnil_vatsal@berkeley.edu" class="contact-link">swapnil_vatsal@<wbr>berkeley.edu</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="logo-linkedin"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/swapnil-vatsal/" class="contact-link" target="_blank" rel="noopener">swapnil-vatsal</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="school-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Studying</p>
+              <p class="contact-link">MFE, UC Berkeley</p>
+            </div>
+          </li>
+          <li class="contact-item">
+            <div class="icon-box"><ion-icon name="location-outline"></ion-icon></div>
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+              <address>Berkeley, California, USA</address>
+            </div>
+          </li>
+        </ul>
+        <div class="separator"></div>
+        <ul class="social-list">
+          <li class="social-item"><a href="https://www.linkedin.com/in/swapnil-vatsal/" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+          <li class="social-item"><a href="mailto:swapnil_vatsal@berkeley.edu" class="social-link" aria-label="Email"><ion-icon name="mail-outline"></ion-icon></a></li>
+          <li class="social-item"><a href="./Resume_Swapnil_Vatsal.pdf" class="social-link" aria-label="Resume PDF"><ion-icon name="document-text-outline"></ion-icon></a></li>
+        </ul>
+      </section>
 
     </div>
   </main>
